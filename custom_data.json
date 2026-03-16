@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "issuer": "Server-A-Production",
+  "subject": "Server-B-Client",
+  "not_before": 1672502400,
+  "not_before_str": "2023-01-01T00:00:00",
+  "not_after": 1704038400,
+  "not_after_str": "2023-12-31T23:59:59",
+  "public_key_fingerprint": "a1b2c3d4e5f678901234567890123456",
+  "issue_time": 1672502400,
+  "custom_data": {
+    "server_id": "SRV-A-001",
+    "permissions": ["read", "write"]
+  }
+}
